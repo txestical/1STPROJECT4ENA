@@ -1,0 +1,54 @@
+div {
+    background-color:rgb(0, 0, 0);
+    height: 100%;
+    width: 100%;
+    border-style: solid;
+    border-color: blueviolet;
+
+    animation-name: KeiTOEna;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes KeiTOEna {
+    0% {border-color: blueviolet;}
+    50% {border-color: greenyellow;}
+    100% {border-color: blueviolet;}
+    
+}
+
+
+
+h1 {
+    color:rgb(94, 52, 190);
+
+    animation-name:K2EText;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    
+}
+
+@keyframes K2EText {
+    0% {color: blueviolet;}
+    50% {color: greenyellow;}
+    100% {color: blueviolet;}
+}
+
+
+center {
+    display:flex;
+    justify-content:center ;
+    align-items:center;
+
+}
+
+centertext {
+    display:flex;
+    justify-content:center ;
+    align-items:center;
+
+}
+
+body {
+    background-color:rgb(0, 0, 0) ;
+}
